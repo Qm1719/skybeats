@@ -1,4 +1,4 @@
-# Rhythm Plane Game
+# Skybeats
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
@@ -36,7 +36,23 @@ When available, it will be placed under `built/android/` as either:
 
 ## Controls
 
-*TBD.* (Add the real controls here.)
+**PC (Windows build)**
+
+- **Pause**: `Esc`
+- **Pause menu**: **Continue**, **Restart**, **Quit**
+
+**Mobile (Android build)**
+
+- **Pause menu**: **Continue**, **Restart**, **Quit**
+
+TODO: fill in movement + lift/flap input once Android build is added.
+
+## Release builds (recommended)
+
+For GitHub, **don’t commit large binaries** into the main repo history. Instead:
+
+- **Windows**: zip the whole folder `built/windows/` (must include `RhythmPlaneGame.exe`, `RhythmPlaneGame_Data/`, `MonoBleedingEdge/`) and upload the zip to a **GitHub Release**.
+- **Android**: upload the `.apk` (or `.aab` for Play) to a **GitHub Release** (or distribute via Play Console later).
 
 ---
 
@@ -114,8 +130,8 @@ License files are next to the assets where noted. **Replace or verify product UR
 | CraftPix — Free Magic and Traps (top-down pixel art) | `Assets/lightning/craftpix-net-805745-free-magic-and-traps-top-down-pixel-art-asset/` | [CraftPix product](https://craftpix.net/freebies/free-magic-and-traps-top-down-pixel-art/) · [license](https://craftpix.net/file-licenses/) |
 | Kenney — Game Icons | `Assets/Kenney_gameIcons/` | [Kenney](https://www.kenney.nl/) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Trees and bushes pack (Luis Zuno / ansimuz) | `Assets/bg/trees_and_bushes_pack/` | [ansimuz.com](https://ansimuz.com/) · CC0 (see `trees_and_bushes_pack/license.txt`) |
-| Fireball VFX sprites (`Effects_Fire_*`) | `Assets/Fireball - Effect/` | *Add source link and license here.* |
-| MiniWorld / shore / character sprites | `Assets/bg/miniworldsprites/` | *Add pack name, author, and license link here.* |
+| Fireball VFX sprites (`Effects_Fire_*`) | `Assets/Fireball - Effect/` | **TODO**: add the original pack link + license text/URL used. |
+| MiniWorld / shore / character sprites | `Assets/bg/miniworldsprites/` | **TODO**: add pack name, author, and license link (and required attribution text). |
 
 ### Fonts referenced in CraftPix readmes (GUI packs)
 
@@ -138,7 +154,12 @@ License files are next to the assets where noted. **Replace or verify product UR
 
 ### `Assets/music/` (game / menu tracks in project)
 
-Examples present in repo: `Freedom Dive - xi.mp3`, `main game - Photon of Fluctuation - Yu-Peng Chen.mp3`, several `HOYO-MiX` tracks, etc. **Confirm redistribution rights** for any commercial build; replace this table with official credits and store links.
+Examples present in repo include `Freedom Dive - xi.mp3`, `main game - Photon of Fluctuation - Yu-Peng Chen.mp3`, and multiple tracks labeled `HOYO-MiX`.
+
+**TODO (required before publishing a public release):**
+
+- Add **official source links** for each track you ship (artist/album/page).
+- State the **license/permission** for redistribution (or remove/replace tracks that you can’t redistribute).
 
 ### `Assets/sfx/` (sound effects)
 
