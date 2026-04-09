@@ -31,7 +31,9 @@ An Android build is provided via **GitHub Releases** (APK).
 
 ## Download (recommended)
 
-Get the latest Windows `.zip` or Android `.apk` from the **GitHub Releases** page for this repository.
+Get the latest Windows `.zip` or Android `.apk` from the GitHub Releases page:
+
+- [Qm1719/skybeats releases](https://github.com/Qm1719/skybeats/releases)
 
 ## Controls
 
