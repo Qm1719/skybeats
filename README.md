@@ -27,25 +27,26 @@ If you don’t see `RhythmPlaneGame.exe`, the build wasn’t included in your co
 
 ### Android
 
-An Android build is **not included yet**.
+An Android build is provided via **GitHub Releases** (APK).
 
-When available, it will be placed under `built/android/` as either:
+## Download (recommended)
 
-- `*.apk` (easy local install / testing)
-- `*.aab` (Google Play app bundle)
+Get the latest Windows `.zip` or Android `.apk` from the **GitHub Releases** page for this repository.
 
 ## Controls
 
 **PC (Windows build)**
 
+- **Move**: move the mouse (or touch position) left/right to steer
+- **Lift / thrust**: **click + hold** to go up; release to fall
 - **Pause**: `Esc`
 - **Pause menu**: **Continue**, **Restart**, **Quit**
 
 **Mobile (Android build)**
 
+- **Move**: **press + hold + move** your finger to steer
+- **Lift / thrust**: **press + hold** to go up; release to fall
 - **Pause menu**: **Continue**, **Restart**, **Quit**
-
-TODO: fill in movement + lift/flap input once Android build is added.
 
 ## Release builds (recommended)
 
@@ -130,8 +131,8 @@ License files are next to the assets where noted. **Replace or verify product UR
 | CraftPix — Free Magic and Traps (top-down pixel art) | `Assets/lightning/craftpix-net-805745-free-magic-and-traps-top-down-pixel-art-asset/` | [CraftPix product](https://craftpix.net/freebies/free-magic-and-traps-top-down-pixel-art/) · [license](https://craftpix.net/file-licenses/) |
 | Kenney — Game Icons | `Assets/Kenney_gameIcons/` | [Kenney](https://www.kenney.nl/) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Trees and bushes pack (Luis Zuno / ansimuz) | `Assets/bg/trees_and_bushes_pack/` | [ansimuz.com](https://ansimuz.com/) · CC0 (see `trees_and_bushes_pack/license.txt`) |
-| Fireball VFX sprites (`Effects_Fire_*`) | `Assets/Fireball - Effect/` | **TODO**: add the original pack link + license text/URL used. |
-| MiniWorld / shore / character sprites | `Assets/bg/miniworldsprites/` | **TODO**: add pack name, author, and license link (and required attribution text). |
+| Fireball VFX sprites (`Effects_Fire_*`) | `Assets/Fireball - Effect/` | [Fireball Effect (OpenGameArt)](https://opengameart.org/content/fireball-effect) · **CC0** |
+| MiniWorld sprites (tiles/characters/etc.) | `Assets/bg/miniworldsprites/` | [MiniWorld Sprites (OpenGameArt)](https://opengameart.org/content/miniworld-sprites) · **CC0** |
 
 ### Fonts referenced in CraftPix readmes (GUI packs)
 
@@ -156,22 +157,17 @@ License files are next to the assets where noted. **Replace or verify product UR
 
 Examples present in repo include `Freedom Dive - xi.mp3`, `main game - Photon of Fluctuation - Yu-Peng Chen.mp3`, and multiple tracks labeled `HOYO-MiX`.
 
-**TODO (required before publishing a public release):**
+Sources (to be refined with official album/track pages if needed):
 
-- Add **official source links** for each track you ship (artist/album/page).
-- State the **license/permission** for redistribution (or remove/replace tracks that you can’t redistribute).
+- **HOYO-MiX** (multiple tracks, including the main menu pool under `Assets/Resources/MainMenuMusic/`)
+- **xi** — “Freedom Dive”
 
 ### `Assets/sfx/` (sound effects)
 
-Filenames suggest third-party IDs (e.g. lightning / fireball clips). **Add per-file source and license** before release, e.g.:
+SFX sources (Pixabay):
 
-- `dragon-studio-lightning-*.mp3`
-- `floraphonic-fireball-whoosh-*.mp3`
-- `koiroylers-fireball-impact-*.mp3`
-- `samc44-lightning-*.mp3`
-- `u_*-lightning-*.mp3`
-
-Placeholder: *Pixabay / Freesound / similar — **verify and link**.*
+- Lightning spell: [Pixabay lightning spell](https://pixabay.com/sound-effects/film-special-effects-lightning-spell-386163/)
+- Fireball whoosh: [Pixabay fireball whoosh](https://pixabay.com/sound-effects/film-special-effects-fireball-whoosh-3-179127/)
 
 ---
 
@@ -197,8 +193,8 @@ Placeholder: *Pixabay / Freesound / similar — **verify and link**.*
 ## Maintainer checklist (before publishing a release)
 
 - [ ] Confirm every CraftPix URL matches the exact pack you downloaded.
-- [ ] Fill in missing attributions (MiniWorld / fireball pack / SFX / music) with **official** links and the **exact license text** required.
-- [ ] Ensure any third‑party music is allowed for redistribution (or replace it).
+- [ ] Confirm redistribution/usage terms for third‑party music (HOYO-MiX, xi) and keep sources/credits up to date.
+- [ ] Keep SFX source links (Pixabay) up to date.
 
 ---
 
