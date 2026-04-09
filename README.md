@@ -50,16 +50,9 @@ Get the latest Windows `.zip` or Android `.apk` from the GitHub Releases page:
 - **Lift / thrust**: **press + hold** to go up; release to fall
 - **Pause menu**: **Continue**, **Restart**, **Quit**
 
-## Release builds (recommended)
-
-For GitHub, **don’t commit large binaries** into the main repo history. Instead:
-
-- **Windows**: zip the whole folder `built/windows/` (must include `RhythmPlaneGame.exe`, `RhythmPlaneGame_Data/`, `MonoBleedingEdge/`) and upload the zip to a **GitHub Release**.
-- **Android**: upload the `.apk` (or `.aab` for Play) to a **GitHub Release** (or distribute via Play Console later).
-
 ---
 
-## Build it yourself
+## Self built from source
 
 ### Requirements
 
@@ -99,7 +92,7 @@ For GitHub, **don’t commit large binaries** into the main repo history. Instea
 If Gradle fails with messages like `C:\Users\<you>\.m2\repository ... (Access is denied)`, it’s a **local permissions / antivirus** issue on your Maven cache.
 
 - Close Unity
-- Fix permissions for `C:\Users\<you>\.m2\repository`
+- Fix permissions for `C:\Users\<you>\.m2\repository` to not read-only, or reopen Unity as Administrator
 - Delete the failing subfolders (or the whole `repository`) so Gradle can re-download
 - Rebuild
 
@@ -157,12 +150,12 @@ License files are next to the assets where noted. **Replace or verify product UR
 
 ### `Assets/music/` (game / menu tracks in project)
 
-Examples present in repo include `Freedom Dive - xi.mp3`, `main game - Photon of Fluctuation - Yu-Peng Chen.mp3`, and multiple tracks labeled `HOYO-MiX`.
+Examples present in repo include `Freedom Dive - Xi.mp3`, and multiple tracks from `HOYO-MiX`.
 
 Sources (to be refined with official album/track pages if needed):
 
 - **HOYO-MiX** (multiple tracks, including the main menu pool under `Assets/Resources/MainMenuMusic/`)
-- **xi** — “Freedom Dive”
+- **Xi** — “Freedom Dive”
 
 ### `Assets/sfx/` (sound effects)
 
@@ -189,15 +182,3 @@ SFX sources (Pixabay):
 
 - **Project license**: `GPL-3.0` (see [`LICENSE`](LICENSE))
 - **Note**: third‑party assets (art, fonts, music, SFX) may use different licenses; see **Third-party art & fonts** and **Audio**.
-
----
-
-## Maintainer checklist (before publishing a release)
-
-- [ ] Confirm every CraftPix URL matches the exact pack you downloaded.
-- [ ] Confirm redistribution/usage terms for third‑party music (HOYO-MiX, xi) and keep sources/credits up to date.
-- [ ] Keep SFX source links (Pixabay) up to date.
-
----
-
-*This file is a template: paths reflect the repo as of the last edit; links and legal text should be reviewed before publication.*
